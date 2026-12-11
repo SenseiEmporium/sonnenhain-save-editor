@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://senseiemporium.github.io/sonnenhain-save-editor/sitemap.xml
